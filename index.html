@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veyl: the Lifting</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#000;font-family:Georgia,'Times New Roman',serif;color:#f7efe1}
+canvas{display:block}
+#start{position:fixed;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,.15),rgba(0,0,0,.65));backdrop-filter:blur(9px) saturate(1.2);-webkit-backdrop-filter:blur(9px) saturate(1.2);text-shadow:0 1px 12px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;z-index:9;transition:opacity 2.5s;cursor:pointer;text-align:center;padding:20px}
+#start h1{font-weight:400;letter-spacing:.3em;font-size:15px;opacity:.7;margin:0}
+#start p{font-size:24px;margin:0;font-style:italic}
+#start small{opacity:.5;font-family:system-ui;font-size:13px}
+#sub{position:fixed;left:50%;bottom:12%;transform:translateX(-50%);font-size:22px;font-style:italic;text-shadow:0 2px 8px #000c;opacity:0;transition:opacity 1s;text-align:center;max-width:88vw;pointer-events:none}
+#hint{position:fixed;left:16px;bottom:14px;font:13px system-ui;opacity:.65;text-shadow:0 1px 3px #000}
+#title{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;opacity:0;transition:opacity 3s;text-shadow:0 4px 30px #0009}
+#title h2{font-size:min(22vw,150px);font-weight:400;letter-spacing:.35em;margin:0 0 0 .35em}
+#title p{font-size:22px;font-style:italic;margin:10px 0 0}
+#title button{pointer-events:auto;margin-top:28px;font:600 15px system-ui;padding:10px 20px;border-radius:999px;border:1px solid #f7efe199;background:#0004;color:#f7efe1;cursor:pointer}
+#title small{font:12px system-ui;opacity:.6;margin-top:10px}
+</style></head><body>
+<div id="start"><h1>VEYL · A RIM VILLAGE · DAWN</h1><p>Something above the village is not a cloud.</p><p style="font-size:17px;opacity:.85">Click to wake up</p><small>Sound on. WASD to walk, mouse or drag to look.</small></div>
+<div id="sub"></div><div id="hint">WASD walk · mouse to look (click to lock) · drag on touch</div>
+<div id="title"><h2>VEYL</h2><p>The land is leaving. Go wherever you want. Find out why.</p><button onclick="location.reload()">Watch again</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/materials.js"></script>
+<script src="js/landscape.js"></script>
+<script src="js/field.js"></script>
+<script src="js/plants.js"></script>
+<script src="js/scarecrow.js"></script>
+<script src="js/ground.js"></script>
+<script src="js/village.js"></script>
+<script src="js/islands.js"></script>
+<script src="js/areas.js"></script>
+<script src="js/life.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/story.js"></script>
+<script src="js/interior.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/map.js"></script>
+<script src="js/debug.js"></script>
+<script src="js/hollow.js"></script>
+<script src="js/feedback.js"></script>
+</body></html>
